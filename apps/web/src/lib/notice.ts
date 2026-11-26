@@ -35,8 +35,8 @@ export function shouldShow(now: number, lastSeenAt: number | null, everyHours: n
  * push to main. The check-in PC and the gate are a separate program and are not affected.
  */
 export const SYSTEM_LOCK = {
-  active: true,
-  // No exemptions: every login is locked (ApexDev lifts it with a push, not a login).
+  active: false, // INV-2026-004 paid (26 Nov 2026); set true to suspend again
+  // No exemptions: when active, every login is locked (ApexDev lifts it with a push, not a login).
   exemptEmails: [] as string[],
 }
 

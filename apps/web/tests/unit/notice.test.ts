@@ -28,13 +28,11 @@ describe('payment notice', () => {
     })
   })
 
-  it('with no exemptions, every login is locked', () => {
-    expect(SYSTEM_LOCK.exemptEmails).toEqual([])
-    expect(isLocked('lgubevu@gmail.com')).toBe(true)
-    expect(isLocked('mhlangasphamandla58@gmail.com')).toBe(true)
-    expect(isLocked('frontdesk@bodytone.co.za')).toBe(true)
-    expect(isLocked(null)).toBe(true)
-    expect(isLocked('')).toBe(true)
+  it('is off now (paid): no login is locked', () => {
+    expect(SYSTEM_LOCK.active).toBe(false)
+    expect(isLocked('lgubevu@gmail.com')).toBe(false)
+    expect(isLocked('frontdesk@bodytone.co.za')).toBe(false)
+    expect(isLocked(null)).toBe(false)
   })
 
   it('an exempt list lets those emails through (case-insensitive) and locks the rest', () => {
