@@ -59,8 +59,13 @@ one branch and only see it; a member belongs to one home branch (other branches 
 daily cash-up, branch comparison, renewals due, busiest hours; Excel and PDF exports. Front desk see
 amounts on payments (their own today on Today, and on member payment lists), never Accounts.
 
-**Out of scope — do not build:** running debit orders, invoicing/billing, refunds, bookings/classes,
-reminders, member app, address, medical information.
+**Planned (not yet built):** automated recurring **debit-order collection via Netcash** — see
+`docs/debit-orders-scope.md`. This adds a backend (Firebase Cloud Functions), so it changes "No server
+code" in §6 when built. Do not start it until the scope doc's open questions are answered and a milestone
+is approved; until then, "Debit order" stays a payment *method* recorded by hand, not a collection Gymli runs.
+
+**Out of scope — do not build:** invoicing/billing, refunds, bookings/classes, reminders, member app,
+address, medical information.
 
 **Personal details** live in `members/{id}/private/details` (staff) and the full ID number in
 `members/{id}/private/identity` (managers only). The check-in PC never reads either. Front desk sees
