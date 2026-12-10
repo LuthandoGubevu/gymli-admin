@@ -24,14 +24,11 @@ function useNav(): NavItem[] {
   return staff.role === 'manager' ? [...NAV, { to: '/accounts', label: 'Accounts', icon: Wallet }] : NAV
 }
 
-/** Body Tone Gym wordmark with the "Management System" subtitle. */
+/** Gymli wordmark — lowercase "gymli" with the full stop in brand green. */
 export function Logo({ size = 34 }: { size?: 34 | 44 }) {
   return (
-    <span className="flex flex-col leading-none">
-      <span className={cx('font-extrabold whitespace-nowrap tracking-tight uppercase', size === 34 ? 'text-24 stretch-66 max-md:text-18' : 'text-34 stretch-66')}>
-        Body Tone <span className="text-brand">Gym</span>
-      </span>
-      <span className={cx('mt-4 font-semibold whitespace-nowrap text-muted uppercase', size === 34 ? 'text-11 tracking-caps max-md:hidden' : 'text-13 tracking-caps')}>Management System</span>
+    <span className={cx('font-extrabold whitespace-nowrap tracking-tight lowercase', size === 34 ? 'text-28 stretch-66 max-md:text-22' : 'text-40 stretch-66')}>
+      gymli<span className="text-brand">.</span>
     </span>
   )
 }
@@ -44,8 +41,8 @@ function Rail() {
     cx('flex size-48 items-center justify-center rounded-full transition-colors', active ? 'bg-white text-ink' : 'text-faint hover:text-white')
   return (
     <nav aria-label="Main" className="fixed top-28 left-24 z-30 flex w-76 flex-col items-center gap-10 rounded-rail bg-rail p-14 shadow-rail max-md:hidden">
-      <Link to="/" aria-label="Body Tone Gym home" className="flex size-48 items-center justify-center rounded-full bg-brand text-20 font-extrabold tracking-tight text-white stretch-68">
-        BT
+      <Link to="/" aria-label="Gymli home" className="flex size-48 items-center justify-center rounded-full bg-brand text-20 font-extrabold tracking-tight text-white stretch-68">
+        G
       </Link>
       <div className="my-6 h-1 w-24 bg-rail-line" />
       {nav.map((n) => (
@@ -95,8 +92,8 @@ export function TurnstileChip({ compact }: { compact?: boolean }) {
   )
 }
 
-/** "Body Tone Soweto" → "Soweto" (the brand is already in the header on phones). */
-const shortBranchName = (name: string) => name.replace(/^body tone( gym)?\s+/i, '') || name
+/** The branch's own name, shown next to the Gymli wordmark. */
+const shortBranchName = (name: string) => name
 
 /** Which branch the screens show. Managers switch; front desk sees their own branch only. */
 export function BranchSwitcher() {
@@ -216,7 +213,7 @@ function TopNav() {
   const nav = useNav()
   return (
     <div data-testid="topbar" className="flex h-56 items-center gap-16 max-2xl:gap-10 max-md:h-44 max-md:gap-8">
-      <Link to="/" aria-label="Body Tone Gym home" className="shrink-0">
+      <Link to="/" aria-label="Gymli home" className="shrink-0">
         <Logo />
       </Link>
       <nav aria-label="Sections" className="ml-16 flex shrink-0 gap-4 rounded-full max-2xl:ml-4 border border-glass-edge bg-glass p-5 backdrop-blur-nav max-lg:hidden">

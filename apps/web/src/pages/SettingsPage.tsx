@@ -177,7 +177,7 @@ export function BranchModal({ branch, onClose, onSave }: { branch: Branch | 'new
   return (
     <Modal open={!!branch} onClose={onClose} locked={busy} width="md" eyebrow="Branches" title={branch === 'new' ? 'Add branch' : 'Rename branch'}>
       <div className="flex flex-col gap-16">
-        <TextField label="Branch name" value={name} onChange={(e) => setName(e.target.value)} placeholder="For example Body Tone Soweto" />
+        <TextField label="Branch name" value={name} onChange={(e) => setName(e.target.value)} placeholder="For example Main branch" />
         {error && <ErrorNote>{error}</ErrorNote>}
         <div className="flex justify-end gap-10">
           <Button variant="ghost" size="xl" className="border-line-14 px-26" onClick={onClose} disabled={busy}>Cancel</Button>

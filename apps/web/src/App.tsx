@@ -34,7 +34,7 @@ function Gate() {
   if (loading)
     return (
       <div className="flex min-h-screen items-center justify-center bg-app">
-        <Spinner label="Starting Body Tone Gym" />
+        <Spinner label="Starting Gymli" />
       </div>
     )
   if (!user || !staff) return <LoginPage noAccess={!!user && noAccess} />

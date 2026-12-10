@@ -45,9 +45,9 @@
   --color-yellow: #ffd43d;       /* ending soon / offline */
   --color-yellow-ink: #3b3519;   /* secondary text on yellow */
 
-  /* Body Tone Gym brand (from their logo). Brand marks only — status colours keep their meaning. */
-  --color-brand: #fb2f30;
-  --color-brand-deep: #d61f22;
+  /* Gymli brand (green). Brand marks only — status colours keep their meaning. */
+  --color-brand: #2fd16e;
+  --color-brand-deep: #1db85a;
   --color-brand-ink: #000000;
 
   /* Busiest-hours heatmap: one hue (the design's green), light → dark */

@@ -41,9 +41,11 @@ export function LoginPage({ noAccess }: { noAccess?: boolean }) {
   return (
     <div className="flex min-h-screen items-center justify-center bg-app p-24 max-md:bg-app-mobile max-md:p-16">
       <div className="flex w-full max-w-480 flex-col gap-24 rounded-frame bg-white p-36 shadow-modal max-md:p-24">
-        <div className="-mx-36 -mt-36 overflow-hidden rounded-t-frame bg-brand-ink max-md:-mx-24 max-md:-mt-24">
-          <img src="/brand/body-tone-gym.jpg" alt="Body Tone Gym, est. 2024" className="block w-full" />
-          <div className="pb-16 text-center text-13 font-semibold tracking-caps text-white uppercase">Management System</div>
+        <div className="-mx-36 -mt-36 flex flex-col items-center gap-6 rounded-t-frame bg-brand-ink px-36 py-40 max-md:-mx-24 max-md:-mt-24 max-md:px-24 max-md:py-32">
+          <span className="text-64 font-extrabold lowercase tracking-tight text-white stretch-66 max-md:text-52">
+            gymli<span className="text-brand">.</span>
+          </span>
+          <div className="text-13 font-semibold tracking-caps text-white/70 uppercase">Gym management system</div>
         </div>
         {noAccess ? (
           <>
